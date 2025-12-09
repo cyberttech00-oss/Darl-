@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darl Spectrum</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.cdnfonts.com/css/algerian" rel="stylesheet">
+</head>
+<body>
+  <!-- Welcome Screen -->
+  <div id="welcomeScreen" class="welcome-screen">
+    <div class="glass-panel">
+      <h1 id="welcomeTitle"></h1>
+      <p id="welcomeText"></p>
+      <button id="viewBtn" class="glass-btn">View</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>Darl Spectrum</h1>
+    <div class="stats-panel glass-panel">
+      <span id="dateTime"></span>
+      <span id="visitorCount">Views 1.4k 👀</span>
+    </div>
+    <div id="hamburger" class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <nav id="menu" class="glass-panel hidden">
+      <ul>
+        <li><a href="#intro">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Intro Section -->
+    <section id="intro" class="glass-panel section">
+      <p id="introText"></p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="services-list">
+        <div class="glass-panel service" data-service="web"><span>💻 Web Development & Design</span><button>Build Yours…</button></div>
+        <div class="glass-panel service" data-service="graphics"><span>🎨 Graphics & Multimedia</span><button>Design Yours…</button></div>
+        <div class="glass-panel service" data-service="marketing"><span>📈 Digital Marketing</span><button>Promote Yours…</button></div>
+        <div class="glass-panel service" data-service="branding"><span>🖌️ Design & Branding</span><button>Brand Yours…</button></div>
+        <div class="glass-panel service" data-service="multimedia"><span>🎬 Multimedia & Entertainment</span><button>Create Yours…</button></div>
+        <div class="glass-panel service" data-service="education"><span>🎓 Education & Training</span><button>Learn Here…</button></div>
+        <div class="glass-panel service" data-service="other"><span>🌐 Other Services</span><button>Try Out…</button></div>
+      </div>
+    </section>
+
+    <!-- Service Details Modal -->
+    <section id="serviceDetails" class="glass-panel section hidden">
+      <h2 id="serviceTitle"></h2>
+      <p id="serviceContent"></p>
+      <button id="serviceCTA" class="glass-btn"></button>
+      <button id="closeService" class="glass-btn">Close</button>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="glass-panel section">
+      <h2>Portfolio</h2>
+      <p id="portfolioText"></p>
+      <div class="portfolio-projects">
+        <!-- AI-generated projects cards inserted via JS -->
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact-list">
+        <a href="https://wa.me/254100876884" target="_blank" class="glass-panel contact-icon">💬</a>
+        <a href="https://t.me/darlington17" target="_blank" class="glass-panel contact-icon">📩</a>
+        <a href="https://instagram.com/am._.wizzy" target="_blank" class="glass-panel contact-icon">📸</a>
+        <a href="https://www.youtube.com" target="_blank" class="glass-panel contact-icon">▶️</a>
+        <a href="mailto:lildarlyn00@gmail.com" class="glass-panel contact-icon">✉️</a>
+      </div>
+    </section>
+
+    <!-- Hero Bottom CTA -->
+    <section id="hero" class="glass-panel section">
+      <p id="heroText">Follow our WhatsApp Channel for Updates!</p>
+      <a href="https://whatsapp.com/channel/0029VbBwWqi65yD6bbG0BQ2f" target="_blank" class="glass-btn">💬 Follow</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="glass-panel">
+    <p>Darl Spectrum – Unlocking tomorrow’s tech, one spectrum at a time.</p>
+    <p>&copy; <span id="currentYear"></span> Darl Spectrum. All rights reserved. Built & Designed by ◄★ 𝔻𝔸ℝ𝕃-𝕊ℙ𝔼ℂ𝕋ℝ𝕌𝕄 ★►─.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
